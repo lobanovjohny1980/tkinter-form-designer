@@ -5,6 +5,9 @@
   "version": "0.1.1",
   "publisher": "lobanovjohny",
   "license": "Unlicense",
+  "sponsor": {
+    "url": "https://boosty.to/lobanovjohny"
+  },
   "author": {
     "name": "Евгений Лобанов"
   },

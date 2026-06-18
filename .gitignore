@@ -22,5 +22,8 @@ Thumbs.db
 *.swp
 *~
 
+# Локальные скрипты
+push_new_version.cmd
+
 # Пользовательские формы (генерируются)
 **/*.tkform.json
