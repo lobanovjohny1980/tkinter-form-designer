@@ -1,5 +1,8 @@
 .vscode/**
+.github/**
+.claude/**
 test/**
 scripts/**
 **/*.tkform.json
 .gitignore
+*.vsix

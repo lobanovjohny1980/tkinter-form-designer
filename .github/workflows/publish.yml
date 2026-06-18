@@ -1,0 +1,36 @@
+name: Publish Extension
+
+# Запускается при пуше тега вида v0.1.0, v0.2.0 и т.д.
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write   # нужно для создания GitHub Release с .vsix
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Package VSIX
+        run: npm run package -- -o "tkinter-form-designer-${{ github.ref_name }}.vsix"
+
+      - name: Publish to VS Code Marketplace
+        run: npm run publish -- -p ${{ secrets.VSCE_PAT }} --packagePath "tkinter-form-designer-${{ github.ref_name }}.vsix"
+
+      - name: Attach VSIX to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: "tkinter-form-designer-${{ github.ref_name }}.vsix"

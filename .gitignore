@@ -1,0 +1,26 @@
+# Зависимости
+node_modules/
+
+# Сборочные артефакты
+*.vsix
+out/
+dist/
+
+# Локальные настройки Claude Code
+.claude/settings.local.json
+
+# Логи
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Редактор
+*.swp
+*~
+
+# Пользовательские формы (генерируются)
+**/*.tkform.json
