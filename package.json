@@ -1,0 +1,105 @@
+{
+  "name": "tkinter-form-designer",
+  "displayName": "Tkinter Form Designer",
+  "description": "Визуальный конструктор форм для Python + Tkinter (как в Delphi / Visual Studio)",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "python",
+    "tkinter",
+    "gui",
+    "form",
+    "designer",
+    "form builder"
+  ],
+  "icon": "media/icon.png",
+  "activationEvents": [
+    "onView:tkinterDesigner.start",
+    "onCustomEditor:tkinterFormDesigner.editor"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "tkinterFormDesigner.open",
+        "title": "Открыть конструктор форм",
+        "category": "Tkinter",
+        "icon": "$(add)"
+      },
+      {
+        "command": "tkinterFormDesigner.openFile",
+        "title": "Открыть в конструкторе Tkinter",
+        "category": "Tkinter"
+      }
+    ],
+    "customEditors": [
+      {
+        "viewType": "tkinterFormDesigner.editor",
+        "displayName": "Tkinter Form Designer",
+        "selector": [
+          {
+            "filenamePattern": "*.tkform.json"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "tkinterDesigner",
+          "title": "Tkinter Designer",
+          "icon": "media/activitybar.svg"
+        }
+      ]
+    },
+    "views": {
+      "tkinterDesigner": [
+        {
+          "id": "tkinterDesigner.start",
+          "name": "Конструктор форм"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "tkinterDesigner.start",
+        "contents": "Визуальный конструктор форм для Python + Tkinter.\n\n[$(add) Открыть конструктор](command:tkinterFormDesigner.open)\n\nПеретащите элементы на форму, настройте свойства и нажмите «Выгрузить в Python»."
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "tkinterFormDesigner.open"
+        },
+        {
+          "command": "tkinterFormDesigner.openFile",
+          "when": "false"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "tkinterFormDesigner.open",
+          "when": "view == tkinterDesigner.start",
+          "group": "navigation"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "tkinterFormDesigner.openFile",
+          "when": "resourceFilename =~ /\\.tkform\\.json$/",
+          "group": "navigation@9"
+        }
+      ]
+    }
+  },
+  "scripts": {},
+  "devDependencies": {}
+}

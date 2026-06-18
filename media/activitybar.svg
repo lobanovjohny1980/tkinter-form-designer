@@ -1,0 +1,6 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 3h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 4v12h16V7H4z"/>
+  <rect fill="currentColor" x="6" y="9.5" width="6" height="2" rx="1"/>
+  <rect fill="currentColor" x="6" y="13" width="6" height="2" rx="1"/>
+  <rect fill="currentColor" x="14" y="9.5" width="4" height="5.5" rx="1"/>
+</svg>

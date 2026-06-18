@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tkinter Form Designer</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <div id="app">
+    <!-- Панель инструментов -->
+    <div id="toolbar">
+      <span class="brand">🧰 Tkinter Form Designer</span>
+      <button id="btnSaveProject" class="tb icon" title="Сохранить проект" disabled>💾</button>
+      <div class="spacer"></div>
+      <button id="btnNew" class="tb">Новый проект</button>
+      <button id="btnLoad" class="tb">Открыть проект…</button>
+      <button id="btnSave" class="tb">Сохранить как…</button>
+      <button id="btnExport" class="tb primary">⬇ Выгрузить в Python</button>
+    </div>
+
+    <div id="body">
+      <!-- Палитра элементов -->
+      <div id="palette">
+        <div class="panel-title">Элементы</div>
+        <div id="paletteList"></div>
+      </div>
+
+      <!-- Холст формы -->
+      <div id="canvasWrap">
+        <div id="formTabs"></div>
+        <div id="canvasScroll">
+          <div id="formWrap">
+            <div id="formTitleBar">
+              <span id="formTitleText">Form</span>
+              <span class="win-btns">&#x2014;&nbsp;&#x25A1;&nbsp;&#x2715;</span>
+            </div>
+            <div id="canvas" tabindex="0">
+              <div id="formArea"></div>
+              <div class="form-handle nw" data-dir="nw"></div>
+              <div class="form-handle n"  data-dir="n"></div>
+              <div class="form-handle ne" data-dir="ne"></div>
+              <div class="form-handle e"  data-dir="e"></div>
+              <div class="form-handle se" data-dir="se"></div>
+              <div class="form-handle s"  data-dir="s"></div>
+              <div class="form-handle sw" data-dir="sw"></div>
+              <div class="form-handle w"  data-dir="w"></div>
+            </div>
+          </div>
+        </div>
+        <div id="statusbar"><span id="status">Готово</span></div>
+      </div>
+
+      <!-- Свойства и события -->
+      <div id="inspector">
+        <div class="tabs">
+          <button class="tab active" data-tab="props">Свойства</button>
+          <button class="tab" data-tab="events">События</button>
+          <button class="tab" data-tab="tree">Дерево</button>
+        </div>
+        <div id="tab-props" class="tabpane active"></div>
+        <div id="tab-events" class="tabpane"></div>
+        <div id="tab-tree" class="tabpane"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>//__SCRIPT__</script>
+</body>
+</html>
