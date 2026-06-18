@@ -4,7 +4,7 @@
   "description": "Визуальный конструктор форм для Python + Tkinter (как в Delphi / Visual Studio)",
   "version": "0.1.2",
   "publisher": "lobanovjohny",
-  "license": "Unlicense",
+  "license": "MIT",
   "sponsor": {
     "url": "https://boosty.to/lobanovjohny"
   },
