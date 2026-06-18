@@ -2,7 +2,7 @@
   "name": "tkinter-form-designer",
   "displayName": "Tkinter Form Designer",
   "description": "Визуальный конструктор форм для Python + Tkinter (как в Delphi / Visual Studio)",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "lobanovjohny",
   "license": "Unlicense",
   "sponsor": {
@@ -13,16 +13,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/lobanovjohny1980/tkinter-form-designer.git" 
+    "url": "https://github.com/lobanovjohny1980/tkinter-form-designer.git"
   },
   "badges": [
     {
       "url": "https://img.shields.io/github/stars/lobanovjohny1980/tkinter-form-designer",
       "href": "https://github.com/lobanovjohny1980/tkinter-form-designer",
       "description": "Звёзды на GitHub"
-    }],
+    }
+  ],
   "bugs": {
-    "url": "https://github.com/lobanovjohny1980/tkinter-form-designer/issues" 
+    "url": "https://github.com/lobanovjohny1980/tkinter-form-designer/issues"
   },
   "homepage": "https://github.com/lobanovjohny1980/tkinter-form-designer/blob/master/README.md",
   "engines": {
